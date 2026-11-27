@@ -37,6 +37,8 @@ Les positionnements font potentiellement sortir l'élément du [flux normal](htt
 
 A noter que la position (et donc potentiellement tout décalage de position) d'un élément prend comme référence la boîte de ses marges externes (et non de sa boîte de contenu).
 
+A noter que la largeur (`width`) d'un block n'est alors plus basée sur le parent, mais sur le contenu.
+
 A noter, pour aller plus loin (notions avancées), que la position (et donc potentiellement tout décalage de position) d'un élément mis hors du flux dans le cadre d'un positionnement est calculée par rapport à un "contexte de positionnement", c'est-à-dire à la position du plus haut élément parent définissant un positionnement. Par défaut, ce contexte sera l'élément `html`, ce qui, dans les faits, correspond exactement à la zone d'affichage du navigateur (viewport). (Toutefois, tout élément redéfinissant le positionnement (par exemple, en définissant un positionnement `relative`) devient un nouveau contexte de positionnement pour tous ses enfants.) 
 
 A noter, pour aller plus loin (notions avancées), que la propriété `z-index` permet de jouer sur la profondeur des éléments positionnés hors du flux ([MDN docs - z-index](https://developer.mozilla.org/fr/docs/Web/CSS/z-index)). Cette propriété permet, en quelque sorte, de définir la valeur de l'axe z des éléments: un élément possédant une valeur plus élévée se retrouvera au-dessus des autres éléments. 
